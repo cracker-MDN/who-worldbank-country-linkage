@@ -1,0 +1,31 @@
+country_who,life_expectancy_2022,health_expenditure_pct_gdp,country_wb,gdp_per_capita_usd_2022,poverty_rate_pct,match_type
+Afghanistan,62.1,11.1,Afghanistan,503,54.5,exact
+Cabo Verde,74.0,5.4,Cabo Verde,3774,58.0,exact
+Cameroon,60.3,4.1,Cameroon,1539,23.8,exact
+China,78.2,5.4,China,12720,0.1,exact
+Colombia,77.3,9.0,Colombia,6104,39.3,exact
+Kazakhstan,73.2,3.6,Kazakhstan,10041,1.3,exact
+Kenya,66.7,6.1,Kenya,2082,36.1,exact
+Mexico,75.0,6.2,Mexico,10046,43.9,exact
+Nigeria,53.6,3.9,Nigeria,2184,40.1,exact
+Syrian Arab Republic,72.7,3.6,Syrian Arab Republic,533,69.3,exact
+North Macedonia,76.0,7.4,North Macedonia,6720,21.9,exact
+Bolivia (Plurinational State of),71.5,7.9,Bolivia,3748,3.8,fuzzy
+"Congo, Democratic Republic of the",60.7,3.8,"Congo, Dem. Rep.",581,76.6,fuzzy
+Côte d'Ivoire,59.3,4.2,Cote d'Ivoire,2282,37.2,fuzzy
+Egypt,72.0,4.3,"Egypt, Arab Rep.",3699,29.7,fuzzy
+Gambia,62.5,3.7,"Gambia, The",774,53.4,fuzzy
+Iran (Islamic Republic of),75.5,8.7,"Iran, Islamic Rep.",7321,2.9,fuzzy
+Kyrgyzstan,72.6,5.0,Kyrgyz Republic,1225,22.4,fuzzy
+Lao People's Democratic Republic,68.3,2.5,Lao PDR,2017,18.3,fuzzy
+Republic of Korea,83.6,8.4,"Korea, Rep.",32423,14.4,fuzzy
+Republic of Moldova,71.9,11.7,Moldova,6046,24.6,fuzzy
+Slovakia,77.8,7.3,Slovak Republic,21574,11.9,fuzzy
+"Tanzania, United Republic of",67.0,3.7,Tanzania,1136,49.1,fuzzy
+United Kingdom of Great Britain and Northern Ireland,81.3,10.2,United Kingdom,45295,18.6,fuzzy
+United States of America,76.1,16.9,United States,76329,17.8,fuzzy
+Venezuela (Bolivarian Republic of),72.1,1.8,"Venezuela, RB",7704,33.0,fuzzy
+Viet Nam,73.7,4.7,Vietnam,4163,4.8,fuzzy
+Yemen,66.1,4.3,"Yemen, Rep.",602,48.6,fuzzy
+Czechia,79.1,9.2,Czech Republic,26821,9.3,fuzzy
+Bahamas,73.9,7.1,"Bahamas, The",34732,18.2,fuzzy
