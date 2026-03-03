@@ -141,4 +141,4 @@ chapter-4-record-linkage/
 
 ---
 
-*Practice project — DataCamp: Cleaning Data in Python, Chapter 4: Record Linkage*
+*Practice project — Cleaning Data in Python, Record Linkage*
